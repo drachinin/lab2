@@ -1,0 +1,3 @@
+Приёмная <info@example.org>, отдел продаж — sales+pc@shop.example.com.
+Ошибки: a..b@example.org, name@-host.ru, user@@example.com.
+Резервный адрес: dev_team@lab-9.example.ru
